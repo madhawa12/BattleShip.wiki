@@ -16,7 +16,8 @@ http://www.hasbro.com/common/instruct/Battleship.PDF
 * First each player will lay out there own ships on there respective grid, and make sure that there opponent cannot see their grid.
 ***
 ## Gameplay
-
+ In this game you will be playing with an opponent in alternative turns, when its your move you select a target cell (identified by its cell number/letter coordination) which corresponds with your opponents board. When a shot is called your opponent will inform you if its a shot or a miss. 
+After a hit or a miss your turn ends. If there is a hit, record it by placing a red peg at the corresponding location identified by the number and letter coordinate. Once all red pegs are filled in a coordinate the corresponding ship has been sunk.
 
 ***
 ## Assets
