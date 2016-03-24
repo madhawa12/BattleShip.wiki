@@ -15,7 +15,7 @@ Group Leader           team Members
 http://www.hasbro.com/common/instruct/Battleship.PDF
 * First each player will lay out there own ships on there respective grid, and make sure that there opponent cannot see their grid.
 
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwic0bfQt9jLAhWSxI4KHbUPDwEQjRwIBw&url=http%3A%2F%2Fwattsupreviews.com%2F2012%2F05%2F10%2Fbattleship-screening-contest%2F&psig=AFQjCNF4pA8Y6I0HA2HzV1S1mSNqC117yA&ust=1458878368847564)
+![](http://geocaching.mypetsvetmequon.com/images/Battleship%20Grid.jpg)
 
 ***
 ## Gameplay
