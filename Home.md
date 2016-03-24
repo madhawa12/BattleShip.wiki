@@ -1,2 +1,21 @@
-Welcome to the BattleShip wiki!
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Battleship_game_board.svg/500px-Battleship_game_board.svg.png)
+## Team and Title Details
+
+
+***
+## Overview of Gameplay
+
+
+***
+## Game screens and flows
+
+
+***
+## User Interface
+
+
+***
+## Gameplay
+
+
+***
+## Assets
