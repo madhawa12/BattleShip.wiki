@@ -11,7 +11,7 @@
 
 ***
 ## User Interface
-
+http://www.hasbro.com/common/instruct/Battleship.PDF
 
 ***
 ## Gameplay
