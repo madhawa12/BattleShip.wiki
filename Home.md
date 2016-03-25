@@ -1,8 +1,11 @@
 ## Team and Title Details
 
+
+
+### **BATTLESHIPS DOCUMENTATION**
+
 [[Bimage/1.png]]
 
-Group Leader    <br>       team Members
 
 ***
 ## Overview of Gameplay
