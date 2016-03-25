@@ -2,13 +2,15 @@
 
 
 
-##### BATTLESHIPS DOCUMENTATION
+#### BATTLESHIPS
 
 [[Bimage/1.png]]
 
 
 ***
 ## Overview of Gameplay
+
+Battleships game is a very famous battle game all over the world. It can be constructs in different rules and different forms. This game can be installed or downloaded for Windows and Mac platform
 
 
 ***
