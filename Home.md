@@ -1,6 +1,6 @@
 ## Team and Title Details
 
-![](Bimage/1.png)
+[[Bimage/1.png]]
 
 Group Leader    <br>       team Members
 
