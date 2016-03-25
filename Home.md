@@ -5,7 +5,7 @@
 #### BATTLESHIPS
 
 [[Bimage/1.png]]
-
+![](BattleshipFlow.png)
 
 ***
 ## Overview of Gameplay
