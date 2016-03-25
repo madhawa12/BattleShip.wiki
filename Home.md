@@ -2,7 +2,7 @@
 
 
 
-### **BATTLESHIPS DOCUMENTATION**
+##### BATTLESHIPS DOCUMENTATION
 
 [[Bimage/1.png]]
 
