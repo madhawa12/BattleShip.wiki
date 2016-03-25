@@ -1,11 +1,16 @@
 ## Team and Title Details
 
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjOzpnevNnLAhUSCo4KHRXlA3cQjRwIBw&url=https%3A%2F%2Fwww.iconfinder.com%2Ficons%2F564870%2Faccount_business_group_people_profile_user_users_icon&bvm=bv.117604692,d.c2E&psig=AFQjCNGnfhtkFaHCJuUQnf3kEMPJ6HvI5Q&ust=1458914013592305)
 
-Group Leader    <br>       team Members
+
+#### BATTLESHIPS
+
+[[Bimage/1.png]]
+
 
 ***
 ## Overview of Gameplay
+
+Battleships game is a very famous battle game all over the world. It can be constructs in different rules and different forms. This game can be installed or downloaded for Windows and Mac platform
 
 
 ***
