@@ -15,7 +15,7 @@ Battleships game is a very famous battle game all over the world. It can be cons
 ***
 ## Game screens and flows
 
-[[Bimage/flowchart.png]]
+[[Bimage/1.png]]
 
 ***
 ## User Interface
