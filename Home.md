@@ -9,7 +9,7 @@
 
 Battleships game is a very famous battle game all over the world. It can be constructs in different rules and different forms. This game can be installed or downloaded for Windows and Mac platform
 
->>"the game is said to have been played by Russian officers before World War I"
+>"the game is said to have been played by Russian officers before World War I"
 
 ***
 ## Game screens and flows
