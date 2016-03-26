@@ -15,7 +15,7 @@ Battleships game is a very famous battle game all over the world. It can be cons
 
 | Platform | Version |
 | :------: | :-----: |
-|   Mac    | 10.10.1 |
+|   OS X   | 10.10.1 |
 |  Windows |    8    |
  
 ***
