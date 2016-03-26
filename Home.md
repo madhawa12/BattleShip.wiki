@@ -2,9 +2,7 @@
 
 
 
-#### BATTLESHIPS
-
-:monkey_face: 
+#### BATTLESHIPS :ship: :ship:
 
 [[Bimage/1.png]]
 
