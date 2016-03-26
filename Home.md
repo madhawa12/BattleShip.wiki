@@ -1,8 +1,7 @@
 ## Team and Title Details
 
 
-
-           :ship: :ship: #### BATTLESHIPS :ship: :ship:
+:ship: :ship: #### BATTLESHIPS :ship: :ship:
 
 [[Bimage/1.png]]
 
