@@ -11,8 +11,16 @@ Battleships game is a very famous battle game all over the world. It can be cons
 
 > <b>"the game is said to have been played by Russian officers before World War I"<b>
 
+
+
+| Platform | Version |
+| :------: | :-----: |
+|   Mac    | 10.10.1 |
+|  Windows |    8    |
+ 
 ***
 ## Game screens and flows
+
 
 ![](Bimage/flowchart.png)
 
