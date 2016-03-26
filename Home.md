@@ -7,9 +7,10 @@
 ***
 ## Overview of Gameplay
 
-Battleships game is a very famous battle game all over the world. It can be constructs in different rules and different forms. This game can be installed or downloaded for Windows and Mac platform
+Battleships is a guessing game for two player and is a very famous battle game all over the world. It can be constructs in different rules and different forms. Originally, it was played using pencil and paper that was invented by Clifford Von Wickler before World War I. 
 
 > <b>"the game is said to have been played by Russian officers before World War I"<b>
+
 
 
 
