@@ -41,3 +41,4 @@ After a hit or a miss your turn ends. If there is a hit, record it by clicking a
 
 ***
 ## Assets
+ * 
