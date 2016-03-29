@@ -12,10 +12,10 @@ Battleships is a guessing game for two player and is a very famous battle game a
 > <b>"the game is said to have been played by Russian officers before World War I"<b>
 
 
-| Platform | Version |
-| :------: | :-----: |
-|   OS X   | 10.10.1 |
-|  Windows |    8    |
+| Platform |        Version       |
+| :------: | :------------------: |
+|   OS X   |  OS X 10.7and above  |
+|  Windows | Windows XP and above |
  
 ***
 ## Game screens and flows
