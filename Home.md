@@ -14,8 +14,8 @@ Battleships is a guessing game for two player and is a very famous battle game a
 
 | Platform |        Version       |
 | :------: | :------------------: |
-|   OS X   |  OS X 10.7and above  |
-|  Windows | Windows XP and above |
+|   OS X   |    v10.7and above    |
+|  Windows |     XP and above     |
  
 ***
 ## Game screens and flows
