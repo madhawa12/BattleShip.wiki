@@ -28,8 +28,13 @@ Battleships is a guessing game for two player and is a very famous battle game a
 
 ***
 ## User Interface
+
 http://www.hasbro.com/common/instruct/Battleship.PDF
-* First each player will lay out there own ships on there respective grid, and make sure that there opponent cannot see their grid.
+* First when any player opens the game, our logo will pop-up, as seen below.
+
+![](http://1.bp.blogspot.com/_vDXYiBKNHU0/R0Q-CMoeLUI/AAAAAAAABrk/mTW1RX6z1KA/s400/Battleship_Logo.jpg)
+
+* After that each player will lay out there own ships on there respective grid, and make sure that there opponent cannot see their grid.
 
 ![](http://geocaching.mypetsvetmequon.com/images/Battleship%20Grid.jpg)
 
