@@ -42,9 +42,9 @@ After a hit or a miss your turn ends. If there is a hit, record it by clicking a
 
 ***
 ## Assets
-* The assets included in the battleship game are
-	The Game board image  -  http://geocaching.mypetsvetmequon.com/images/Battleship%20Grid.jpg - 
-	Row and column headings indicated by alphabetic characters and numbers to represent cells
-	Image files of five types of ships in various sizes
-	Image files to indicate the score or amount of ships sunk
+*The assets included in the battleship game are
+  -The Game board image      https://camo.githubusercontent.com/8aaac30531e4ee57325b16b0169da3d04452a9e9/687474703a2f2f67656f63616368696e672e6d79706574737665746d6571756f6e2e636f6d2f696d616765732f426174746c6573686970253230477269642e6a7067 
+- Row and column headings indicated by alphabetic characters and numbers to represent cells
+-Image files of five types of ships in various sizes
+-Image files to indicate the score or amount of ships sunk
 	
