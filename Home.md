@@ -48,6 +48,8 @@ Battleships is a guessing game for two player and is a very famous battle game a
 
 ![](http://cdn.makeuseof.com/wp-content/uploads/2015/07/Battleship.png?b68665)
 
+* As shown above on the right grid it show the opponents grid, but the ships are hidden, if the player hits the correct coordinate that their opponent has placed their ship, it will be crossed with red.
+
 
 ***
 ## Gameplay
