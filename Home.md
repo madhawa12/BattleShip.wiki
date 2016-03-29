@@ -42,8 +42,7 @@ After a hit or a miss your turn ends. If there is a hit, record it by clicking a
 
 ***
 ## Assets
- *The assets included in the battleship game are:
-
+* The assets included in the battleship game are
 	The Game board image  -  http://geocaching.mypetsvetmequon.com/images/Battleship%20Grid.jpg - 
 	Row and column headings indicated by alphabetic characters and numbers to represent cells
 	Image files of five types of ships in various sizes
