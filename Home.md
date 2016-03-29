@@ -45,6 +45,8 @@ http://www.hasbro.com/common/instruct/Battleship.PDF
 
 [[images/battleship.PNG]]
 
+[[images/BattleshipGameplay.PNG]]
+
 ***
 ## Gameplay
 
