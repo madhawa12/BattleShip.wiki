@@ -32,7 +32,8 @@ http://www.hasbro.com/common/instruct/Battleship.PDF
 
 * Each player will be given 5 ships of different sizes they will drag and drop the shapes where they want to place it.
 
-[[images/battleship.png]]
+[[images/battleship.PNG]]
+
 ***
 ## Gameplay
 
