@@ -20,8 +20,11 @@ Battleships is a guessing game for two player and is a very famous battle game a
 ***
 ## Game screens and flows
 
+*Diagram below is basically how the Battleship game works.
 
 [[Bimage/flowchart.png]]
+
+
 
 ***
 ## User Interface
