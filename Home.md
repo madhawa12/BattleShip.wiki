@@ -50,6 +50,8 @@ Battleships is a guessing game for two player and is a very famous battle game a
 
 * As shown above on the right grid it show the opponents grid, but the ships are hidden, if the player hits the correct coordinate that their opponent has placed their ship, it will be crossed with red.
 
+* And at the end, the winner will be chosen by which person has destroyed the most ships of their opponent.
+
 
 ***
 ## Gameplay
