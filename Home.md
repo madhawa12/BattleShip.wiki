@@ -34,10 +34,7 @@ http://www.hasbro.com/common/instruct/Battleship.PDF
 
 ![](http://1.bp.blogspot.com/_vDXYiBKNHU0/R0Q-CMoeLUI/AAAAAAAABrk/mTW1RX6z1KA/s400/Battleship_Logo.jpg)
 
-*Secondly they will automatically get logged into the Main menu, where they have the option of:
-            + Changing the settings
-            + Reading details about the game
-            + checking how to play, etc.
+*Secondly they will automatically get logged into the Main menu, where they have the option of, Changing the settings, reading details about the game and checking how to play, etc.
 
 
 * After that each player will lay out there own ships on there respective grid, and make sure that there opponent cannot see their grid.
