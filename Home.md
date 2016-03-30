@@ -11,6 +11,12 @@ Battleships is a guessing game for two player and is a very famous battle game a
 
 > <b>"the game is said to have been played by Russian officers before World War I"<b>
 
+####Visual Style
+* Creating the Visual style of the game was not only just about the creativity artwork of the game. Basically, Visual Style was implemented for the player to solve the problem created by the game. For Battleship game, it is basically in 2D instead of 3D.
+
+####Audio Style
+* This game doesn’t need to collaborate by talking to another player. However as a digital games, it does consist sounds, music and other auditory elements. This is whereby gives the hint and clues to the player while playing the game.
+
 
 | Platform |        Version       |
 | :------: | :------------------: |
